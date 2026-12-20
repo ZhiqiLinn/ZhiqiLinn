@@ -9,7 +9,7 @@
 
 📫 Reach me via email: **zhiqilinn@gmail.com**
 
-🦸‍♀️ Click to view my <a href="https://zhiqilinn.github.io"> Webpage</a>
+🦸‍♀️ Click to view my <a href="https://zhiqilinn.github.io"> Webpage, updated on 2023, further work are not available in the site.</a>
 
 💬 Click to view my <a href="https://www.linkedin.com/in/zhiqi-linn"> LinkedIn</a>
 
